@@ -3,38 +3,38 @@
     <channel>
         <title>Nagare Worker</title>
         <item>
+            <title>0.14.5</title>
+            <pubDate>Sun, 13 Dec 2026 06:24:51 +0000</pubDate>
+            <sparkle:version>60</sparkle:version>
+            <sparkle:shortVersionString>0.14.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/raphaelnew/nagare-releases/releases/download/downloads/NagareWorker-0.14.5.zip" length="84968737" type="application/octet-stream" sparkle:edSignature="+7wikIW1kiEhb1S9h+jWYrgjvB04LjkKsuxCqBRSx7K6f1fR2lMJlmL/LpgKLLLvBzpjR4VW9jF4VaN5ZsnyAw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/raphaelnew/nagare-releases/releases/download/downloads/Nagare%20Worker60-59.delta" sparkle:deltaFrom="59" length="47018" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="paW0lRdxFaXRvQY8tP6AaY1xqz1lkesWWwASDEqf4pNdP2IEuLuRmucvVXPZ4QkxYYGZmQCSMx9Roehs5peXBA=="/>
+                <enclosure url="https://github.com/raphaelnew/nagare-releases/releases/download/downloads/Nagare%20Worker60-58.delta" sparkle:deltaFrom="58" length="48870" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="o6MUpdbt8scAGXwUUXZSGPfplknp+DgW7c5Cy5qRMn5vQJVWs44naqYDoziPcHWP9EfwHF9hBURtbJwqk1qPDA=="/>
+                <enclosure url="https://github.com/raphaelnew/nagare-releases/releases/download/downloads/Nagare%20Worker60-57.delta" sparkle:deltaFrom="57" length="176250" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="iIbDZRG6mU3kvSyFjUl1e27l3b8MNeaHAqPC+DJT8mFGhOH0cwGE1uOf5+mcL7GoB8S9QcMbLcZ/UipKvCrXAQ=="/>
+                <enclosure url="https://github.com/raphaelnew/nagare-releases/releases/download/downloads/Nagare%20Worker60-56.delta" sparkle:deltaFrom="56" length="513602" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="bVn62jS8jn3twnHZVN+qYpOoWjZryDsQ+8ZVkxMveHZGer1nwlYFoZ0xCF3yLWNHHnNGQsZcHe2HCIS9vza7BA=="/>
+                <enclosure url="https://github.com/raphaelnew/nagare-releases/releases/download/downloads/Nagare%20Worker60-55.delta" sparkle:deltaFrom="55" length="515426" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="YhplmrLKJHpI5RZE4YrxQH7sRBRoyrF1Y3CHmN6+hvgBc/bXnG7h0MRo5iEYYmyo9a6G9tcrKxidqyklQUSnAg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.14.4</title>
-            <pubDate>Sat, 12 Dec 2026 21:45:45 +0000</pubDate>
+            <pubDate>Sun, 13 Dec 2026 06:24:46 +0000</pubDate>
             <sparkle:version>59</sparkle:version>
             <sparkle:shortVersionString>0.14.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <enclosure url="https://github.com/raphaelnew/nagare-releases/releases/download/downloads/NagareWorker-0.14.4.zip" length="84967500" type="application/octet-stream" sparkle:edSignature="I59WA+w5DkFPKB31dSsiyLvL1mWRmsVtNDRbcUnwZBk3ELp7zUgopJ3cFBURPiFHwBeEZliv3QuciFq6+4bHDw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/raphaelnew/nagare-releases/releases/download/downloads/Nagare%20Worker59-58.delta" sparkle:deltaFrom="58" length="44582" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="zkPV4IPIY/J5jImPdJcmFBQf9qmtuWwcNxMYgRkuD5JVSv83QmNx+Rj0PnouP6Jzgdxn14K/74jrxnS566txDA=="/>
-                <enclosure url="https://github.com/raphaelnew/nagare-releases/releases/download/downloads/Nagare%20Worker59-57.delta" sparkle:deltaFrom="57" length="174550" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="T79ui8lrZZLhZlRf0C02H1dam+fkjR8iN6ilY2P4q9+GVZcWR54gi25yMlz2lBal/tXTKoKU37MzYolRpfXOAw=="/>
-                <enclosure url="https://github.com/raphaelnew/nagare-releases/releases/download/downloads/Nagare%20Worker59-56.delta" sparkle:deltaFrom="56" length="512366" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="YChbKdLB9whsX9dC+w5CG5FFXdW4bw1B2+/u8oqJuVUIfTkWj4pX+vvDLEj+8u3wixwLU0j1P/Ux8op3Gdo5Dw=="/>
-                <enclosure url="https://github.com/raphaelnew/nagare-releases/releases/download/downloads/Nagare%20Worker59-55.delta" sparkle:deltaFrom="55" length="512758" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="G+YyA4FzV5N372X6A3o0n6qZFqQe15DkqzDVWUbjCKpmiyczI4u3OIhKpGXGycBE4pmfYIqIQFvyZAPta6FLBQ=="/>
-                <enclosure url="https://github.com/raphaelnew/nagare-releases/releases/download/downloads/Nagare%20Worker59-54.delta" sparkle:deltaFrom="54" length="522506" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="f7Jbjfy1OrLlKEAXxLV7PDka5ihhGTpH5xEp9z1TnuN0afBH8BiqxlUNmIK+fEF/mOhN+jiD7xDOJ/XwpYz/DA=="/>
-            </sparkle:deltas>
         </item>
         <item>
             <title>0.14.3</title>
-            <pubDate>Sat, 12 Dec 2026 21:45:39 +0000</pubDate>
+            <pubDate>Sun, 13 Dec 2026 06:24:46 +0000</pubDate>
             <sparkle:version>58</sparkle:version>
             <sparkle:shortVersionString>0.14.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <enclosure url="https://github.com/raphaelnew/nagare-releases/releases/download/downloads/NagareWorker-0.14.3.zip" length="84967022" type="application/octet-stream" sparkle:edSignature="zbRcOdC0i6a952Aj8wgDTlmJ/DxbZj5b0sehJ3w9XgVh9pXlAhbzjCwmWl/kGTjhIMdzlvsQsG56LhFM3VjrCQ=="/>
-        </item>
-        <item>
-            <title>0.14.2</title>
-            <pubDate>Sat, 12 Dec 2026 21:45:39 +0000</pubDate>
-            <sparkle:version>57</sparkle:version>
-            <sparkle:shortVersionString>0.14.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/raphaelnew/nagare-releases/releases/download/downloads/NagareWorker-0.14.2.zip" length="84965189" type="application/octet-stream" sparkle:edSignature="vwFVMNbhv/MZW/JQNekReDHu1sA1WO2Pv3qnr28yrnxHg0wWh/gc2Sll5C3k6IAefwbDuxpmwwELKJLRDspbBg=="/>
         </item>
     </channel>
 </rss>
